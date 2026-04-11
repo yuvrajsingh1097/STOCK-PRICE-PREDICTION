@@ -1,0 +1,17 @@
+Fetches real stock data using yfinance
+Scales data with MinMaxScaler for stable training
+Sliding window sequence generation (default: 60-day lookback)
+Trains LSTM with early stopping + learning rate scheduler
+Plots Actual vs Predicted prices with confidence shading
+Calculates RMSE, MAE, and MAPE evaluation metrics
+Supports multi-stock prediction by changing the ticker symbol
+
+
+
+
+yfinance
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow>=2.10
